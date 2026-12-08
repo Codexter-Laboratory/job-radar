@@ -1,54 +1,54 @@
 {
-  "startedAt": "2026-12-07T18:49:30.154Z",
-  "finishedAt": "2026-12-07T18:53:45.452Z",
+  "startedAt": "2026-12-08T17:53:43.808Z",
+  "finishedAt": "2026-12-08T17:57:29.841Z",
   "sources": [
     {
       "source": "company-sites",
       "ok": true,
       "fetched": 18,
-      "durationMs": 152757,
+      "durationMs": 141521,
       "error": "11/15 site(s) gave nothing: stxnext.com, 10clouds.com, softwaremansion.com, miquido.com, boldare.com, tsh.io, brainhub.eu, vazco.eu, pragmaticcoders.com, elitex.systems, inwedo.com"
     },
     {
       "source": "greenhouse",
       "ok": true,
-      "fetched": 870,
-      "durationMs": 6283,
+      "fetched": 873,
+      "durationMs": 5665,
       "error": "14 company slug(s) failed: deel, pleo, personio, mollie, taxfix, hostaway, zoi, smartly, vinted, bolt, trade-republic, getyourguide, babbel, adjust"
     },
     {
       "source": "lever",
       "ok": false,
       "fetched": 0,
-      "durationMs": 16492,
+      "durationMs": 4195,
       "error": "10 company slug(s) failed: netguru, proxify, whimsical, welocalize, mimo, plentific, sporty, paymentology, yassir, tabby"
     },
     {
       "source": "ashby",
       "ok": true,
-      "fetched": 202,
-      "durationMs": 1884,
+      "fetched": 201,
+      "durationMs": 1742,
       "error": "2 company slug(s) failed: cal.com, activepieces"
     },
     {
       "source": "workable",
       "ok": true,
       "fetched": 51,
-      "durationMs": 2362,
+      "durationMs": 2162,
       "error": "2 company slug(s) failed: insify, sunscrapers"
     },
     {
       "source": "recruitee",
       "ok": false,
       "fetched": 0,
-      "durationMs": 1956,
+      "durationMs": 1472,
       "error": "3 company slug(s) failed: mews, productboard, kiwi"
     },
     {
       "source": "smartrecruiters",
       "ok": true,
       "fetched": 0,
-      "durationMs": 1
+      "durationMs": 0
     },
     {
       "source": "personio",
@@ -59,59 +59,59 @@
     {
       "source": "remotive",
       "ok": true,
-      "fetched": 14,
-      "durationMs": 456
+      "fetched": 15,
+      "durationMs": 72
     },
     {
       "source": "remoteok",
       "ok": true,
-      "fetched": 99,
-      "durationMs": 1042
+      "fetched": 100,
+      "durationMs": 693
     },
     {
       "source": "arbeitnow",
       "ok": true,
       "fetched": 900,
-      "durationMs": 810
+      "durationMs": 429
     },
     {
       "source": "himalayas",
       "ok": true,
       "fetched": 20,
-      "durationMs": 176
+      "durationMs": 79
     },
     {
       "source": "jobicy",
       "ok": true,
       "fetched": 100,
-      "durationMs": 719
+      "durationMs": 566
     },
     {
       "source": "weworkremotely",
       "ok": false,
       "fetched": 0,
-      "durationMs": 1978,
-      "error": "all WWR feeds failed: Entity expansion limit exceeded: 1156 > 1000; Entity expansion limit exceeded: 1128 > 1000"
+      "durationMs": 752,
+      "error": "all WWR feeds failed: Entity expansion limit exceeded: 1161 > 1000; Entity expansion limit exceeded: 1192 > 1000"
     },
     {
       "source": "linkedin",
       "ok": true,
       "fetched": 20,
-      "durationMs": 4004
+      "durationMs": 3928
     },
     {
       "source": "job-boards",
       "ok": true,
       "fetched": 50,
-      "durationMs": 64363
+      "durationMs": 62741
     }
   ],
   "totals": {
-    "fetched": 2344,
+    "fetched": 2348,
     "afterPrefilter": 41,
     "afterDedupe": 41,
     "classified": 41,
     "eligible": 41,
-    "newSinceLastRun": 12
+    "newSinceLastRun": 13
   }
 }
