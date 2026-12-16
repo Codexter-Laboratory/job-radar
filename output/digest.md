@@ -1,14 +1,32 @@
-# Job radar — 2026-12-15
+# Job radar — 2026-12-16
 
-0 new, 0 still open, 27 needing a look.
+0 new, 0 still open, 30 needing a look.
 
 ## Low confidence, worth a glance
 
-- [Full Stack Developer (node.js, TypeScript)](https://justjoin.it/job-offer/cognizant-technology-solutions-full-stack-developer-node-js-typescript--warszawa-javascript) — Cognizant Technology Solutions · confidence 0
+- [Forward Deployed Engineer SAP Basis & Cloud  (m/f/d)](https://himalayas.app/companies/zoi/jobs/forward-deployed-engineer-sap-basis-cloud-m-f-d?utm_source=api) — Zoi · confidence 0
   classifier disabled
-- [Senior Front End Developer (React / 3D Graphics)](https://justjoin.it/job-offer/svitla-systems-senior-front-end-developer-react-3d-graphics--warszawa-javascript-ad6db1a3) — Svitla Systems · confidence 0
+- [Enterprise Solutions Engineer, Channel - French](https://www.arbeitnow.com/jobs/companies/ninjaone/enterprise-solutions-engineer-channel-french-111650) — Ninjaone · confidence 0
   classifier disabled
-- [Forward Deployed Engineer](https://www.arbeitnow.co.uk/jobs/companies/nearform/forward-deployed-engineer-17388) — nearform · confidence 0
+- [Staff Forward Deployed Engineer ](https://job-boards.greenhouse.io/gitlab/jobs/8976711002) — gitlab · confidence 0
+  classifier disabled
+- [Solutions Engineer](https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8) — linear · confidence 0
+  classifier disabled
+- [Solutions Engineer](https://www.arbeitnow.nl/jobs/companies/nice/solutions-engineer-70430) — nice · confidence 0
+  classifier disabled
+- [Senior Software-Entwickler (m/w/d) – PHP/Symfony & React – Berlin - Hybrid](https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-software-entwickler-php-symfony-react-berlin-hybrid-312444) — MRP My Recruitment Partners Ltd. · confidence 0
+  classifier disabled
+- [Programista / Programistka full-stack (TypeScript, React, NestJS, AI)](https://justjoin.it/job-offer/bytewave-sp-z-o-o--programista-programistka-full-stack-typescript-react-nestjs-ai--gdansk-javascript) — ByteWave Sp. z o.o. · confidence 0
+  classifier disabled
+- [Solutions Engineer (UK)](https://www.arbeitnow.co.uk/jobs/companies/august/remote-solutions-engineer-uk-150276) — August · confidence 0
+  classifier disabled
+- [Senior Software Engineer - JavaScript/Vue (UK Remote)](https://www.arbeitnow.co.uk/jobs/companies/dayshape/senior-software-engineer-javascript-vue-uk-remote-104670) — Dayshape · confidence 0
+  classifier disabled
+- [Senior Fullstack Engineer (AI)](https://justjoin.it/job-offer/techni-schools-senior-fullstack-engineer-ai--lublin-javascript) — Techni Schools · confidence 0
+  classifier disabled
+- [Agentic Software Engineer (m/w/d) - Erneuerbare Energien](https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800) — Allgeier Inovar Gmbh · confidence 0
+  classifier disabled
+- [Forward Deployed Engineer](https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/forward-deployed-engineer-zaltbommel-223643) — Cyclomedia Technology · confidence 0
   classifier disabled
 - [Frontend Software Engineer](https://jobicy.com/jobs/161933-frontend-software-engineer) — Wayflyer · confidence 0
   classifier disabled
@@ -16,19 +34,13 @@
   classifier disabled
 - [Senior Frontend Developer with React and Next.js](https://apply.workable.com/j/7A65BB6447) — netguru · confidence 0
   classifier disabled
-- [Senior Fullstack-Entwickler (m/w/d) – PHP/Symfony & React – Berlin](https://www.arbeitnow.com/jobs/companies/mrp-my-recruitment-partners-ltd/senior-fullstack-entwickler-php-symfony-react-berlin-35070) — MRP My Recruitment Partners Ltd. · confidence 0
-  classifier disabled
-- [Senior Frontend Engineer (gn)](https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-379460) — Ingestro · confidence 0
-  classifier disabled
 - [Senior Frontend Engineer (Vue.js)](https://www.arbeitnow.nl/jobs/companies/dyflexis/senior-frontend-engineer-vuejs-the-hague-373764) — Dyflexis · confidence 0
   classifier disabled
 - [Senior Full Stack Developer (PHP & Vue.js)](https://www.arbeitnow.nl/jobs/companies/dyflexis/senior-full-stack-developer-php-vuejs-the-hague-321345) — Dyflexis · confidence 0
   classifier disabled
-- [Senior Front-End Developer](https://www.arbeitnow.nl/jobs/companies/priva/senior-front-end-developer-de-lier-276580) — Priva · confidence 0
-  classifier disabled
-- [Frontend Engineer](https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/frontend-engineer-zoetermeer-117629) — SHIFTBASE B.V. · confidence 0
-  classifier disabled
 - [Remote Office Assistant](https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495) — Coalition Technologies  · confidence 0
+  classifier disabled
+- [UX & Front-end Architect](https://justjoin.it/job-offer/maxio-ux-front-end-architect-krakow-javascript) — Maxio · confidence 0
   classifier disabled
 - [Senior Frontend Developer (Micro-Frontend)](https://nofluffjobs.com/job/senior-frontend-developer-micro-frontend-1dea-remote) — 1dea · confidence 0
   classifier disabled
@@ -40,23 +52,17 @@
   classifier disabled
 - [Senior Frontend Developer](https://nofluffjobs.com/job/senior-frontend-developer-itfs-remote) — ITFS Sp. z o.o. · confidence 0
   classifier disabled
-- [Senior Frontend Developer](https://justjoin.it/job-offer/emagine-polska-senior-frontend-developer--lisbon-javascript-a8519ed6) — emagine Polska · confidence 0
+- [Senior Frontend Engineer (React, TypeScript, AI) (m/f/x)](https://justjoin.it/job-offer/awareson-sp-z-o-o--senior-frontend-engineer-react-typescript-ai-m-f-x--warszawa-javascript) — Awareson Sp. z o.o. · confidence 0
   classifier disabled
 - [Senior Frontend Developer Angular](https://nofluffjobs.com/job/senior-frontend-developer-angular-rits-center-remote) — Rits Center · confidence 0
   classifier disabled
 - [Senior Frontend Developer (React / TypeScript / Micro Frontends) with German](https://nofluffjobs.com/job/senior-frontend-developer-react-typescript-micro-frontends-with-german-spyrosoft-remote) — Spyrosoft · confidence 0
   classifier disabled
-- [Senior Fullstack Engineer](https://justjoin.it/job-offer/jutro-medical-senior-fullstack-engineer-warszawa-javascript-7130c564) — Jutro Medical · confidence 0
-  classifier disabled
-- [Senior React/Next.js Developer](https://nofluffjobs.com/job/senior-react-next-js-developer-flugger-poland-remote) — Flügger Poland Sp. z o.o. · confidence 0
-  classifier disabled
-- [Frontend Developer with German](https://nofluffjobs.com/job/frontend-developer-with-german-link-group-remote) — Link Group · confidence 0
-  classifier disabled
-- [Senior Frontend Engineer (React)](https://nofluffjobs.com/job/senior-frontend-engineer-react-scalo-remote) — Scalo · confidence 0
-  classifier disabled
-- [Intermediate Fullstack Engineer, Subscription Lifecycle ](https://job-boards.greenhouse.io/gitlab/jobs/8922249002) — gitlab · confidence 0
-  classifier disabled
 - [Frontend developer](https://es.linkedin.com/jobs/view/frontend-developer-at-scalian-spain-4501366097) — Scalian Spain · confidence 0
+  classifier disabled
+- [Frontend Engineer](https://nl.linkedin.com/jobs/view/frontend-engineer-at-mendix-4466270731) — Mendix · confidence 0
+  classifier disabled
+- [Frontend Developer](https://www.linkedin.com/jobs/view/frontend-developer-at-invenia-search-4495925945) — Invenia Search · confidence 0
   classifier disabled
 
 ## Sources that failed
