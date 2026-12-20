@@ -1,26 +1,36 @@
-# Job radar — 2026-12-19
+# Job radar — 2026-12-20
 
-0 new, 0 still open, 22 needing a look.
+0 new, 0 still open, 24 needing a look.
 
 ## Low confidence, worth a glance
 
+- [Senior Product Owner/ Forward Deployed Executive - AI Delivery](https://www.arbeitnow.com/jobs/companies/provectus/senior-product-owner-forward-deployed-executive-ai-delivery-germany-81720) — Provectus · confidence 0
+  classifier disabled
+- [Full Stack Software Engineer - AI Finance Agent](https://jobicy.com/jobs/163230-full-stack-software-engineer-ai-finance-agent) — BJAK · confidence 0
+  classifier disabled
+- [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615) — ElevenLabs · confidence 0
+  classifier disabled
+- [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255) — ElevenLabs · confidence 0
+  classifier disabled
+- [Lead Full Stack Engineer](https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689) — Akersystems · confidence 0
+  classifier disabled
+- [Frontend Developer (Data Visualisation) (English and French)](https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032) — Intetics 2 · confidence 0
+  classifier disabled
 - [Full Stack Engineer](https://jobicy.com/jobs/163116-full-stack-engineer-10) — BJAK · confidence 0
   classifier disabled
 - [Full-Stack Engineer - ElevenMusic](https://jobicy.com/jobs/163113-full-stack-engineer-elevenmusic) — Elevenlabs · confidence 0
-  classifier disabled
-- [Mobile Engineer - React Native (100% Remote) - Worldwide](https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084) — Tether Operations Limited · confidence 0
-  classifier disabled
-- [Fullstack Engineer - AgenticOps (100% Remote)](https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/fullstack-engineer-agenticops-100-remote-united-kindom-333132) — Tether Operations Limited · confidence 0
   classifier disabled
 - [Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK](https://job-boards.greenhouse.io/gitlab/jobs/8698330002) — gitlab · confidence 0
   classifier disabled
 - [Intermediate Fullstack Engineer, Subscription Lifecycle ](https://job-boards.greenhouse.io/gitlab/jobs/8922249002) — gitlab · confidence 0
   classifier disabled
+- [Senior React Full-stack Developer](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138) — Lemon.io · confidence 0
+  classifier disabled
 - [Solutions Engineer, Startup Programs](https://jobs.ashbyhq.com/Ashby/17b670f6-4371-4f6b-8094-14ad36485fe9) — ashby · confidence 0
   classifier disabled
 - [Senior Frontend Engineer](https://sumup.com/careers/positions/8634748002?gh_jid=8634748002) — sumup · confidence 0
   classifier disabled
-- [Full-Stack Engineer (Mid-Level): Product Application Team](https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team) — Logz.io · confidence 0
+- [Fullstack Developer (Angular + Java)](https://justjoin.it/job-offer/scalo-fullstack-developer-angular-java--warszawa-javascript) — SCALO · confidence 0
   classifier disabled
 - [Senior Frontend Developer/Developerka (obszar inwestycji)](https://nofluffjobs.com/job/senior-frontend-developer-developerka-obszar-inwestycji-astek-polska-remote) — ASTEK Polska · confidence 0
   classifier disabled
@@ -36,13 +46,7 @@
   classifier disabled
 - [Senior Frontend Developer (Micro-Frontend)](https://nofluffjobs.com/job/senior-frontend-developer-micro-frontend-1dea-remote) — 1dea · confidence 0
   classifier disabled
-- [Senior UI Engineer (React, Redux)](https://justjoin.it/job-offer/optiveum-senior-ui-engineer-react-redux--krakow-javascript) — Optiveum · confidence 0
-  classifier disabled
-- [Frontend Software Developer (Angular, .NET)](https://justjoin.it/job-offer/shimi-sp-z-o-o--frontend-software-developer-angular-net--warszawa-javascript-ba394127) — Shimi Sp. z o.o. · confidence 0
-  classifier disabled
 - [Fullstack .NET + Angular [M/F]](https://nofluffjobs.com/job/fullstack-net-angular-m-f-arche-solutions-remote) — Arche Solutions · confidence 0
-  classifier disabled
-- [Fullstack Engineer (Kotlin&React) z j. angielskim – Finance and Controlling (B2B)](https://justjoin.it/job-offer/dmtech-polska-fullstack-engineer-kotlin-react-z-j-angielskim---finance-and-controlling-b2b--wroclaw-javascript) — dmTECH Polska · confidence 0
   classifier disabled
 - [Frontend Developer - future projects (M/F/NB)](https://pl.linkedin.com/jobs/view/frontend-developer-future-projects-m-f-nb-at-etteplan-4345200203) — Etteplan · confidence 0
   classifier disabled
