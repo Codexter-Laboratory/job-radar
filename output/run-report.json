@@ -1,47 +1,47 @@
 {
-  "startedAt": "2026-12-27T12:52:16.098Z",
-  "finishedAt": "2026-12-27T13:00:27.475Z",
+  "startedAt": "2026-12-28T15:55:01.126Z",
+  "finishedAt": "2026-12-28T15:59:07.881Z",
   "sources": [
     {
       "source": "company-sites",
       "ok": true,
       "fetched": 11,
-      "durationMs": 394798,
+      "durationMs": 152310,
       "error": "11/15 site(s) gave nothing: stxnext.com, 10clouds.com, softwaremansion.com, miquido.com, boldare.com, tsh.io, brainhub.eu, vazco.eu, pragmaticcoders.com, elitex.systems, inwedo.com"
     },
     {
       "source": "greenhouse",
       "ok": true,
-      "fetched": 808,
-      "durationMs": 6401,
+      "fetched": 810,
+      "durationMs": 6438,
       "error": "14 company slug(s) failed: deel, pleo, personio, mollie, taxfix, hostaway, zoi, smartly, vinted, bolt, trade-republic, getyourguide, babbel, adjust"
     },
     {
       "source": "lever",
       "ok": false,
       "fetched": 0,
-      "durationMs": 13707,
+      "durationMs": 3499,
       "error": "10 company slug(s) failed: netguru, proxify, whimsical, welocalize, mimo, plentific, sporty, paymentology, yassir, tabby"
     },
     {
       "source": "ashby",
       "ok": true,
       "fetched": 177,
-      "durationMs": 2009,
+      "durationMs": 1906,
       "error": "2 company slug(s) failed: cal.com, activepieces"
     },
     {
       "source": "workable",
       "ok": true,
       "fetched": 27,
-      "durationMs": 2447,
+      "durationMs": 2664,
       "error": "2 company slug(s) failed: insify, sunscrapers"
     },
     {
       "source": "recruitee",
       "ok": false,
       "fetched": 0,
-      "durationMs": 1780,
+      "durationMs": 1693,
       "error": "3 company slug(s) failed: mews, productboard, kiwi"
     },
     {
@@ -59,60 +59,59 @@
     {
       "source": "remotive",
       "ok": true,
-      "fetched": 11,
-      "durationMs": 156
+      "fetched": 10,
+      "durationMs": 173
     },
     {
       "source": "remoteok",
       "ok": true,
       "fetched": 100,
-      "durationMs": 655
+      "durationMs": 728
     },
     {
       "source": "arbeitnow",
       "ok": true,
       "fetched": 900,
-      "durationMs": 601
+      "durationMs": 507
     },
     {
       "source": "himalayas",
       "ok": true,
       "fetched": 20,
-      "durationMs": 122
+      "durationMs": 89
     },
     {
       "source": "jobicy",
       "ok": true,
       "fetched": 100,
-      "durationMs": 277
+      "durationMs": 258
     },
     {
       "source": "weworkremotely",
       "ok": false,
       "fetched": 0,
-      "durationMs": 822,
+      "durationMs": 777,
       "error": "all WWR feeds failed: Entity expansion limit exceeded: 1026 > 1000; Entity expansion limit exceeded: 1064 > 1000"
     },
     {
       "source": "linkedin",
-      "ok": false,
-      "fetched": 0,
-      "durationMs": 108,
-      "error": "429 Too Many Requests for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=react%20developer%20remote&location=Worldwide&f_WT=2&f_TPR=r604800&start=0"
+      "ok": true,
+      "fetched": 20,
+      "durationMs": 3997
     },
     {
       "source": "job-boards",
       "ok": true,
       "fetched": 50,
-      "durationMs": 67471
+      "durationMs": 71699
     }
   ],
   "totals": {
-    "fetched": 2204,
-    "afterPrefilter": 26,
-    "afterDedupe": 25,
-    "classified": 25,
-    "eligible": 25,
-    "newSinceLastRun": 4
+    "fetched": 2225,
+    "afterPrefilter": 22,
+    "afterDedupe": 22,
+    "classified": 22,
+    "eligible": 22,
+    "newSinceLastRun": 2
   }
 }
