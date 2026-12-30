@@ -1,54 +1,54 @@
 {
-  "startedAt": "2026-12-29T14:44:46.162Z",
-  "finishedAt": "2026-12-29T14:48:55.525Z",
+  "startedAt": "2026-12-30T13:52:39.224Z",
+  "finishedAt": "2026-12-30T13:56:41.643Z",
   "sources": [
     {
       "source": "company-sites",
       "ok": true,
       "fetched": 11,
-      "durationMs": 154091,
+      "durationMs": 151616,
       "error": "11/15 site(s) gave nothing: stxnext.com, 10clouds.com, softwaremansion.com, miquido.com, boldare.com, tsh.io, brainhub.eu, vazco.eu, pragmaticcoders.com, elitex.systems, inwedo.com"
     },
     {
       "source": "greenhouse",
       "ok": true,
-      "fetched": 812,
-      "durationMs": 6396,
+      "fetched": 808,
+      "durationMs": 5941,
       "error": "14 company slug(s) failed: deel, pleo, personio, mollie, taxfix, hostaway, zoi, smartly, vinted, bolt, trade-republic, getyourguide, babbel, adjust"
     },
     {
       "source": "lever",
       "ok": false,
       "fetched": 0,
-      "durationMs": 10603,
+      "durationMs": 4250,
       "error": "10 company slug(s) failed: netguru, proxify, whimsical, welocalize, mimo, plentific, sporty, paymentology, yassir, tabby"
     },
     {
       "source": "ashby",
       "ok": true,
       "fetched": 178,
-      "durationMs": 2024,
+      "durationMs": 1846,
       "error": "2 company slug(s) failed: cal.com, activepieces"
     },
     {
       "source": "workable",
       "ok": true,
       "fetched": 27,
-      "durationMs": 2344,
+      "durationMs": 2580,
       "error": "2 company slug(s) failed: insify, sunscrapers"
     },
     {
       "source": "recruitee",
       "ok": false,
       "fetched": 0,
-      "durationMs": 1277,
+      "durationMs": 1208,
       "error": "3 company slug(s) failed: mews, productboard, kiwi"
     },
     {
       "source": "smartrecruiters",
       "ok": true,
       "fetched": 0,
-      "durationMs": 1
+      "durationMs": 0
     },
     {
       "source": "personio",
@@ -60,58 +60,59 @@
       "source": "remotive",
       "ok": true,
       "fetched": 10,
-      "durationMs": 90
+      "durationMs": 67
     },
     {
       "source": "remoteok",
       "ok": true,
       "fetched": 100,
-      "durationMs": 722
+      "durationMs": 541
     },
     {
       "source": "arbeitnow",
       "ok": true,
       "fetched": 900,
-      "durationMs": 477
+      "durationMs": 368
     },
     {
       "source": "himalayas",
       "ok": true,
       "fetched": 20,
-      "durationMs": 101
+      "durationMs": 59
     },
     {
       "source": "jobicy",
       "ok": true,
       "fetched": 100,
-      "durationMs": 302
+      "durationMs": 559
     },
     {
       "source": "weworkremotely",
       "ok": false,
       "fetched": 0,
-      "durationMs": 1637,
-      "error": "all WWR feeds failed: Entity expansion limit exceeded: 1026 > 1000; Entity expansion limit exceeded: 1016 > 1000"
+      "durationMs": 695,
+      "error": "all WWR feeds failed: Entity expansion limit exceeded: 1026 > 1000; Entity expansion limit exceeded: 1019 > 1000"
     },
     {
       "source": "linkedin",
-      "ok": true,
-      "fetched": 20,
-      "durationMs": 3736
+      "ok": false,
+      "fetched": 0,
+      "durationMs": 2059,
+      "error": "429 Too Many Requests for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=frontend%20engineer%20remote%20emea&location=Worldwide&f_WT=2&f_TPR=r604800&start=0"
     },
     {
       "source": "job-boards",
       "ok": true,
       "fetched": 50,
-      "durationMs": 65548
+      "durationMs": 70616
     }
   ],
   "totals": {
-    "fetched": 2228,
-    "afterPrefilter": 27,
-    "afterDedupe": 27,
-    "classified": 27,
-    "eligible": 27,
-    "newSinceLastRun": 11
+    "fetched": 2204,
+    "afterPrefilter": 23,
+    "afterDedupe": 22,
+    "classified": 22,
+    "eligible": 22,
+    "newSinceLastRun": 8
   }
 }
