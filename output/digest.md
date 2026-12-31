@@ -1,10 +1,18 @@
-# Job radar — 2026-12-30
+# Job radar — 2026-12-31
 
 0 new, 0 still open, 22 needing a look.
 
 ## Low confidence, worth a glance
 
-- [Fullstack Engineer](https://justjoin.it/job-offer/emagine-polska-fullstack-engineer-krakow-javascript) — emagine Polska · confidence 0
+- [Manager, Forward Deployed Engineering - Munich](https://www.arbeitnow.com/jobs/companies/openai/manager-forward-deployed-engineering-munich-304030) — OpenAI · confidence 0
+  classifier disabled
+- [Forward Deployed AI Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044) — ANGEHEUERT GmbH · confidence 0
+  classifier disabled
+- [Full Stack Tech Lead](https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521) — LessonUp · confidence 0
+  classifier disabled
+- [Solution Expert](https://www.arbeitnow.fr/jobs/companies/360learning/remote-solution-expert-109826) — 360Learning · confidence 0
+  classifier disabled
+- [Medior/Senior Full Stack Developer](https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-111142) — Momo Medical · confidence 0
   classifier disabled
 - [Forward Deployed AI Engineer (m/w/d)](https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448) — ANGEHEUERT GmbH Personalberatung · confidence 0
   classifier disabled
@@ -12,33 +20,25 @@
   classifier disabled
 - [Solutions Architect, New Logo](https://www.arbeitnow.com/jobs/companies/jfrog/solutions-architect-new-logo-394526) — Jfrog · confidence 0
   classifier disabled
+- [Full Stack Software Engineer - AI Finance Agent](https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935) — Bjak · confidence 0
+  classifier disabled
+- [Full Stack Engineer](https://www.arbeitnow.com/jobs/companies/bjak/full-stack-engineer-germany-139064) — Bjak · confidence 0
+  classifier disabled
 - [Senior Full Stack Product Engineer (TypeScript)](https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2) — Maze · confidence 0
   classifier disabled
 - [Frontend Developer (React)](https://nofluffjobs.com/job/frontend-developer-react-yard-corporate-remote-1) — Yard Corporate · confidence 0
   classifier disabled
 - [Fullstack Python Developer - freelance](https://jobicy.com/jobs/173201-fullstack-python-developer-freelance) — Lingaro · confidence 0
   classifier disabled
-- [Security Solutions Engineer](https://www.arbeitnow.co.uk/jobs/companies/mazehq/remote-security-solutions-engineer-180435) — Mazehq · confidence 0
-  classifier disabled
-- [VP, Solutions Engineering](https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/vp-solutions-engineering-132440) — beyondtrust · confidence 0
-  classifier disabled
-- [Senior Software Engineer, Fullstack (Repayments UX)](https://jobicy.com/jobs/172943-senior-software-engineer-fullstack-repayments-ux) — Affirm · confidence 0
-  classifier disabled
-- [Senior Forward Deployed Google Workspace Engineer (m/f/d)](https://www.arbeitnow.com/jobs/companies/zoi/senior-forward-deployed-google-workspace-engineer-berlin-307839) — Zoi · confidence 0
-  classifier disabled
-- [FDE Data  (m/f/d)](https://www.arbeitnow.com/jobs/companies/zoi/fde-data-berlin-209295) — Zoi · confidence 0
-  classifier disabled
-- [Full-Stack Engineer - ElevenCreative Enterprise](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494) — ElevenLabs · confidence 0
-  classifier disabled
-- [Full-Stack Engineer - Ads Engine](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944) — ElevenLabs · confidence 0
-  classifier disabled
-- [Full-Stack Engineer - Creative Agents](https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813) — ElevenLabs · confidence 0
+- [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) — Neuroscale AI · confidence 0
   classifier disabled
 - [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) — SkyCell AG · confidence 0
   classifier disabled
 - [$6K Monthly Customer Service Agent](https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468) — LaBottega USA · confidence 0
   classifier disabled
 - [Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK](https://job-boards.greenhouse.io/gitlab/jobs/8698330002) — gitlab · confidence 0
+  classifier disabled
+- [Front-end Software Engineer 2 (React)](https://justjoin.it/job-offer/allegro-front-end-software-engineer-2-react--poznan-javascript) — Allegro · confidence 0
   classifier disabled
 - [Solutions Engineer, Startup Programs](https://jobs.ashbyhq.com/Ashby/17b670f6-4371-4f6b-8094-14ad36485fe9) — ashby · confidence 0
   classifier disabled
@@ -54,4 +54,4 @@
 - lever: 10 company slug(s) failed: netguru, proxify, whimsical, welocalize, mimo, plentific, sporty, paymentology, yassir, tabby
 - recruitee: 3 company slug(s) failed: mews, productboard, kiwi
 - weworkremotely: all WWR feeds failed: Entity expansion limit exceeded: 1026 > 1000; Entity expansion limit exceeded: 1019 > 1000
-- linkedin: 429 Too Many Requests for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=frontend%20engineer%20remote%20emea&location=Worldwide&f_WT=2&f_TPR=r604800&start=0
+- linkedin: 429 Too Many Requests for https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=react%20developer%20remote&location=Worldwide&f_WT=2&f_TPR=r604800&start=0
